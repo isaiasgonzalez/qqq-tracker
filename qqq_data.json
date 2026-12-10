@@ -1,1021 +1,1027 @@
 {
   "indice": "QQQ",
-  "fecha_actualizacion": "2026-12-08T23:50:56",
-  "fecha_datos_mercado": "2026-12-08",
-  "mercado_operado_hoy": true,
-  "variacion_real_qqq": 0.8647,
-  "variacion_mensual_qqq": -0.9709,
-  "variacion_anual_qqq": 4.0767,
-  "total_componentes": 100,
+  "fecha_actualizacion": "2026-12-10T03:49:11",
+  "fecha_datos_mercado": "2026-12-09",
+  "mercado_operado_hoy": false,
+  "variacion_real_qqq": 0.6095,
+  "variacion_mensual_qqq": -3.7771,
+  "variacion_anual_qqq": 4.582,
+  "total_componentes": 101,
   "componentes": [
     {
       "ticker": "NVDA",
       "nombre": "NVIDIA Corp",
       "peso_pct": 8.85,
-      "precio_actual": 129.86,
-      "precio_cierre_anterior": 130.87,
-      "variacion_pct": -0.7718,
-      "impacto_indice_pct": -0.0683,
-      "volumen": 229869305
+      "precio_actual": 132.82,
+      "precio_cierre_anterior": 129.86,
+      "variacion_pct": 2.2794,
+      "impacto_indice_pct": 0.20173,
+      "volumen": 269721500
     },
     {
       "ticker": "AAPL",
       "nombre": "Apple Inc",
       "peso_pct": 7.46,
-      "precio_actual": 354.05,
-      "precio_cierre_anterior": 349.46,
-      "variacion_pct": 1.3135,
-      "impacto_indice_pct": 0.09799,
-      "volumen": 37178375
+      "precio_actual": 352.27,
+      "precio_cierre_anterior": 354.05,
+      "variacion_pct": -0.5028,
+      "impacto_indice_pct": -0.03751,
+      "volumen": 31622700
     },
     {
       "ticker": "MSFT",
       "nombre": "Microsoft Corp",
       "peso_pct": 5.91,
-      "precio_actual": 476.88,
-      "precio_cierre_anterior": 458.57,
-      "variacion_pct": 3.9928,
-      "impacto_indice_pct": 0.23597,
-      "volumen": 26398709
+      "precio_actual": 457.89,
+      "precio_cierre_anterior": 476.88,
+      "variacion_pct": -3.9821,
+      "impacto_indice_pct": -0.23534,
+      "volumen": 26830000
     },
     {
       "ticker": "MU",
       "nombre": "Micron Technology Inc",
       "peso_pct": 5.03,
-      "precio_actual": 665.15,
-      "precio_cierre_anterior": 678.12,
-      "variacion_pct": -1.9126,
-      "impacto_indice_pct": -0.0962,
-      "volumen": 24695853
+      "precio_actual": 739.08,
+      "precio_cierre_anterior": 665.15,
+      "variacion_pct": 11.1148,
+      "impacto_indice_pct": 0.55907,
+      "volumen": 49960000
     },
     {
       "ticker": "AMZN",
       "nombre": "Amazon.com Inc",
       "peso_pct": 4.42,
-      "precio_actual": 259.43,
-      "precio_cierre_anterior": 255.26,
-      "variacion_pct": 1.6336,
-      "impacto_indice_pct": 0.07221,
-      "volumen": 30869670
+      "precio_actual": 257.55,
+      "precio_cierre_anterior": 259.43,
+      "variacion_pct": -0.7247,
+      "impacto_indice_pct": -0.03203,
+      "volumen": 28674300
     },
     {
       "ticker": "AMD",
       "nombre": "Advanced Micro Devices Inc",
       "peso_pct": 3.41,
-      "precio_actual": 418.96,
-      "precio_cierre_anterior": 428.69,
-      "variacion_pct": -2.2697,
-      "impacto_indice_pct": -0.0774,
-      "volumen": 19587355
+      "precio_actual": 437.85,
+      "precio_cierre_anterior": 418.96,
+      "variacion_pct": 4.5088,
+      "impacto_indice_pct": 0.15375,
+      "volumen": 24143300
     },
     {
       "ticker": "GOOGL",
       "nombre": "Alphabet Inc Class A",
       "peso_pct": 3.13,
-      "precio_actual": 284.55,
-      "precio_cierre_anterior": 287.75,
-      "variacion_pct": -1.1121,
-      "impacto_indice_pct": -0.03481,
-      "volumen": 29857520
+      "precio_actual": 282.54,
+      "precio_cierre_anterior": 284.55,
+      "variacion_pct": -0.7064,
+      "impacto_indice_pct": -0.02211,
+      "volumen": 31213700
     },
     {
       "ticker": "GOOG",
       "nombre": "Alphabet Inc Class C",
       "peso_pct": 2.91,
-      "precio_actual": 280.06,
-      "precio_cierre_anterior": 283.98,
-      "variacion_pct": -1.3804,
-      "impacto_indice_pct": -0.04017,
-      "volumen": 17431759
+      "precio_actual": 278.59,
+      "precio_cierre_anterior": 280.06,
+      "variacion_pct": -0.5249,
+      "impacto_indice_pct": -0.01527,
+      "volumen": 19807100
     },
     {
       "ticker": "META",
       "nombre": "Meta Platforms Inc",
       "peso_pct": 2.9,
-      "precio_actual": 660.62,
-      "precio_cierre_anterior": 650.6,
-      "variacion_pct": 1.5401,
-      "impacto_indice_pct": 0.04466,
-      "volumen": 16800672
+      "precio_actual": 651.17,
+      "precio_cierre_anterior": 660.62,
+      "variacion_pct": -1.4305,
+      "impacto_indice_pct": -0.04148,
+      "volumen": 12412500
     },
     {
       "ticker": "TSLA",
       "nombre": "Tesla Inc",
       "peso_pct": 2.81,
-      "precio_actual": 364.7,
-      "precio_cierre_anterior": 368.12,
-      "variacion_pct": -0.929,
-      "impacto_indice_pct": -0.0261,
-      "volumen": 40216137
+      "precio_actual": 349.02,
+      "precio_cierre_anterior": 364.7,
+      "variacion_pct": -4.2994,
+      "impacto_indice_pct": -0.12081,
+      "volumen": 38649400
     },
     {
       "ticker": "AVGO",
       "nombre": "Broadcom Inc",
       "peso_pct": 2.69,
-      "precio_actual": 312.04,
-      "precio_cierre_anterior": 310.22,
-      "variacion_pct": 0.5867,
-      "impacto_indice_pct": 0.01578,
-      "volumen": 23138535
+      "precio_actual": 316.37,
+      "precio_cierre_anterior": 312.04,
+      "variacion_pct": 1.3876,
+      "impacto_indice_pct": 0.03733,
+      "volumen": 36999500
     },
     {
       "ticker": "WMT",
       "nombre": "Walmart Inc",
       "peso_pct": 2.3,
-      "precio_actual": 126.31,
-      "precio_cierre_anterior": 125.72,
-      "variacion_pct": 0.4693,
-      "impacto_indice_pct": 0.01079,
-      "volumen": 17508149
+      "precio_actual": 126.22,
+      "precio_cierre_anterior": 126.31,
+      "variacion_pct": -0.0713,
+      "impacto_indice_pct": -0.00164,
+      "volumen": 14892000
     },
     {
       "ticker": "INTC",
       "nombre": "Intel Corp",
       "peso_pct": 2.11,
-      "precio_actual": 55.35,
-      "precio_cierre_anterior": 55.64,
-      "variacion_pct": -0.5212,
-      "impacto_indice_pct": -0.011,
-      "volumen": 66227210
+      "precio_actual": 57.55,
+      "precio_cierre_anterior": 55.35,
+      "variacion_pct": 3.9747,
+      "impacto_indice_pct": 0.08387,
+      "volumen": 83644900
     },
     {
       "ticker": "CSCO",
       "nombre": "Cisco Systems Inc",
       "peso_pct": 1.89,
-      "precio_actual": 117.01,
-      "precio_cierre_anterior": 110.64,
-      "variacion_pct": 5.7574,
-      "impacto_indice_pct": 0.10881,
-      "volumen": 33109253
+      "precio_actual": 120.57,
+      "precio_cierre_anterior": 117.01,
+      "variacion_pct": 3.0425,
+      "impacto_indice_pct": 0.0575,
+      "volumen": 28866600
     },
     {
       "ticker": "COST",
       "nombre": "Costco Wholesale Corp",
       "peso_pct": 1.78,
-      "precio_actual": 1085.86,
-      "precio_cierre_anterior": 1096.73,
-      "variacion_pct": -0.9911,
-      "impacto_indice_pct": -0.01764,
-      "volumen": 1577240
+      "precio_actual": 1081.25,
+      "precio_cierre_anterior": 1085.86,
+      "variacion_pct": -0.4245,
+      "impacto_indice_pct": -0.00756,
+      "volumen": 1868600
     },
     {
       "ticker": "PLTR",
       "nombre": "Palantir Technologies Inc",
       "peso_pct": 1.75,
-      "precio_actual": 184.42,
-      "precio_cierre_anterior": 177.56,
-      "variacion_pct": 3.8635,
-      "impacto_indice_pct": 0.06761,
-      "volumen": 16616330
+      "precio_actual": 188.41,
+      "precio_cierre_anterior": 184.42,
+      "variacion_pct": 2.1635,
+      "impacto_indice_pct": 0.03786,
+      "volumen": 17041200
     },
     {
       "ticker": "LRCX",
       "nombre": "Lam Research Corp",
       "peso_pct": 1.69,
-      "precio_actual": 188.965,
-      "precio_cierre_anterior": 190.42,
-      "variacion_pct": -0.7641,
-      "impacto_indice_pct": -0.01291,
-      "volumen": 8860697
+      "precio_actual": 191.72,
+      "precio_cierre_anterior": 188.97,
+      "variacion_pct": 1.4553,
+      "impacto_indice_pct": 0.02459,
+      "volumen": 12461100
     },
     {
       "ticker": "AMAT",
       "nombre": "Applied Materials Inc",
       "peso_pct": 1.58,
-      "precio_actual": 316.38,
-      "precio_cierre_anterior": 312.06,
-      "variacion_pct": 1.3844,
-      "impacto_indice_pct": 0.02187,
-      "volumen": 5017866
+      "precio_actual": 325.98,
+      "precio_cierre_anterior": 316.38,
+      "variacion_pct": 3.0343,
+      "impacto_indice_pct": 0.04794,
+      "volumen": 5610000
     },
     {
       "ticker": "NFLX",
       "nombre": "Netflix Inc",
       "peso_pct": 1.44,
-      "precio_actual": 59.46,
-      "precio_cierre_anterior": 58.98,
-      "variacion_pct": 0.8138,
-      "impacto_indice_pct": 0.01172,
-      "volumen": 29225304
+      "precio_actual": 59.94,
+      "precio_cierre_anterior": 59.46,
+      "variacion_pct": 0.8073,
+      "impacto_indice_pct": 0.01163,
+      "volumen": 27365900
     },
     {
       "ticker": "SPCX",
       "nombre": "Space Exploration Technologies Corp",
       "peso_pct": 1.24,
-      "precio_actual": 135.125,
-      "precio_cierre_anterior": 128.2,
-      "variacion_pct": 5.4017,
-      "impacto_indice_pct": 0.06698,
-      "volumen": 79673300
+      "precio_actual": 137.98,
+      "precio_cierre_anterior": 135.13,
+      "variacion_pct": 2.1091,
+      "impacto_indice_pct": 0.02615,
+      "volumen": 119168000
     },
     {
       "ticker": "PANW",
       "nombre": "Palo Alto Networks Inc",
       "peso_pct": 1.19,
-      "precio_actual": 471.11,
-      "precio_cierre_anterior": 455.14,
-      "variacion_pct": 3.5088,
-      "impacto_indice_pct": 0.04175,
-      "volumen": 9792673
+      "precio_actual": 455.87,
+      "precio_cierre_anterior": 471.11,
+      "variacion_pct": -3.2349,
+      "impacto_indice_pct": -0.0385,
+      "volumen": 8079800
     },
     {
       "ticker": "SNDK",
       "nombre": "Sandisk Corp",
       "peso_pct": 1.13,
-      "precio_actual": 89.6,
-      "precio_cierre_anterior": 90.83,
-      "variacion_pct": -1.3542,
-      "impacto_indice_pct": -0.0153,
-      "volumen": 89598231
+      "precio_actual": 93.42,
+      "precio_cierre_anterior": 89.6,
+      "variacion_pct": 4.2634,
+      "impacto_indice_pct": 0.04818,
+      "volumen": 117110200
     },
     {
       "ticker": "KLAC",
       "nombre": "KLA Corp",
       "peso_pct": 1.06,
-      "precio_actual": 139.71,
-      "precio_cierre_anterior": 140.18,
-      "variacion_pct": -0.3353,
-      "impacto_indice_pct": -0.00355,
-      "volumen": 7808799
+      "precio_actual": 143.6,
+      "precio_cierre_anterior": 139.71,
+      "variacion_pct": 2.7843,
+      "impacto_indice_pct": 0.02951,
+      "volumen": 8334400
     },
     {
       "ticker": "AMGN",
       "nombre": "Amgen Inc",
       "peso_pct": 1.04,
-      "precio_actual": 481.12,
-      "precio_cierre_anterior": 481.26,
-      "variacion_pct": -0.0291,
-      "impacto_indice_pct": -0.0003,
-      "volumen": 1863061
+      "precio_actual": 481.92,
+      "precio_cierre_anterior": 481.12,
+      "variacion_pct": 0.1663,
+      "impacto_indice_pct": 0.00173,
+      "volumen": 1777700
     },
     {
       "ticker": "TXN",
       "nombre": "Texas Instruments Inc",
       "peso_pct": 1.03,
-      "precio_actual": 276.17,
-      "precio_cierre_anterior": 274.31,
-      "variacion_pct": 0.6781,
-      "impacto_indice_pct": 0.00698,
-      "volumen": 5308278
+      "precio_actual": 284.52,
+      "precio_cierre_anterior": 276.17,
+      "variacion_pct": 3.0235,
+      "impacto_indice_pct": 0.03114,
+      "volumen": 5626100
     },
     {
       "ticker": "LIN",
       "nombre": "Linde PLC",
       "peso_pct": 0.97,
-      "precio_actual": 517.4,
-      "precio_cierre_anterior": 522.16,
-      "variacion_pct": -0.9116,
-      "impacto_indice_pct": -0.00884,
-      "volumen": 1374766
+      "precio_actual": 519.96,
+      "precio_cierre_anterior": 517.4,
+      "variacion_pct": 0.4948,
+      "impacto_indice_pct": 0.0048,
+      "volumen": 1554100
     },
     {
       "ticker": "CRWD",
       "nombre": "Crowdstrike Holdings Inc",
       "peso_pct": 0.95,
-      "precio_actual": 257.23,
-      "precio_cierre_anterior": 245.47,
-      "variacion_pct": 4.7908,
-      "impacto_indice_pct": 0.04551,
-      "volumen": 13363819
+      "precio_actual": 246.37,
+      "precio_cierre_anterior": 257.23,
+      "variacion_pct": -4.2219,
+      "impacto_indice_pct": -0.04011,
+      "volumen": 8920200
     },
     {
       "ticker": "TMUS",
       "nombre": "T-Mobile US Inc",
       "peso_pct": 0.87,
-      "precio_actual": 165.34,
-      "precio_cierre_anterior": 168.87,
-      "variacion_pct": -2.0904,
-      "impacto_indice_pct": -0.01819,
-      "volumen": 4855330
+      "precio_actual": 163.15,
+      "precio_cierre_anterior": 165.34,
+      "variacion_pct": -1.3245,
+      "impacto_indice_pct": -0.01152,
+      "volumen": 6053000
     },
     {
       "ticker": "MRVL",
       "nombre": "Marvell Technology Inc",
       "peso_pct": 0.86,
-      "precio_actual": 146.79,
-      "precio_cierre_anterior": 146.71,
-      "variacion_pct": 0.0545,
-      "impacto_indice_pct": 0.00047,
-      "volumen": 16690735
+      "precio_actual": 153.88,
+      "precio_cierre_anterior": 146.79,
+      "variacion_pct": 4.83,
+      "impacto_indice_pct": 0.04154,
+      "volumen": 18351100
     },
     {
       "ticker": "STX",
       "nombre": "Seagate Technology Holdings PLC",
       "peso_pct": 0.83,
-      "precio_actual": 513.79,
-      "precio_cierre_anterior": 509.63,
-      "variacion_pct": 0.8163,
-      "impacto_indice_pct": 0.00678,
-      "volumen": 2259927
+      "precio_actual": 537.92,
+      "precio_cierre_anterior": 513.79,
+      "variacion_pct": 4.6965,
+      "impacto_indice_pct": 0.03898,
+      "volumen": 2609700
     },
     {
       "ticker": "PEP",
       "nombre": "PepsiCo Inc",
       "peso_pct": 0.83,
-      "precio_actual": 137.1,
-      "precio_cierre_anterior": 137.65,
-      "variacion_pct": -0.3996,
-      "impacto_indice_pct": -0.00332,
-      "volumen": 7903140
+      "precio_actual": 136.46,
+      "precio_cierre_anterior": 137.1,
+      "variacion_pct": -0.4668,
+      "impacto_indice_pct": -0.00387,
+      "volumen": 6249700
     },
     {
       "ticker": "GILD",
       "nombre": "Gilead Sciences Inc",
       "peso_pct": 0.82,
-      "precio_actual": 171.72,
-      "precio_cierre_anterior": 173.35,
-      "variacion_pct": -0.9403,
-      "impacto_indice_pct": -0.00771,
-      "volumen": 9483244
+      "precio_actual": 171.57,
+      "precio_cierre_anterior": 171.72,
+      "variacion_pct": -0.0873,
+      "impacto_indice_pct": -0.00072,
+      "volumen": 4509500
     },
     {
       "ticker": "QCOM",
       "nombre": "QUALCOMM Inc",
       "peso_pct": 0.78,
-      "precio_actual": 156.7,
-      "precio_cierre_anterior": 155.93,
-      "variacion_pct": 0.4938,
-      "impacto_indice_pct": 0.00385,
-      "volumen": 6417523
+      "precio_actual": 160.97,
+      "precio_cierre_anterior": 156.7,
+      "variacion_pct": 2.725,
+      "impacto_indice_pct": 0.02126,
+      "volumen": 7345600
     },
     {
       "ticker": "SHOP",
       "nombre": "Shopify Inc",
       "peso_pct": 0.78,
-      "precio_actual": 150.85,
-      "precio_cierre_anterior": 147.02,
-      "variacion_pct": 2.6051,
-      "impacto_indice_pct": 0.02032,
-      "volumen": 7022518
+      "precio_actual": 154.08,
+      "precio_cierre_anterior": 150.85,
+      "variacion_pct": 2.1412,
+      "impacto_indice_pct": 0.0167,
+      "volumen": 8956400
     },
     {
       "ticker": "ADI",
       "nombre": "Analog Devices Inc",
       "peso_pct": 0.78,
-      "precio_actual": 338.2,
-      "precio_cierre_anterior": 339.26,
-      "variacion_pct": -0.3124,
-      "impacto_indice_pct": -0.00244,
-      "volumen": 3461179
+      "precio_actual": 345.51,
+      "precio_cierre_anterior": 338.2,
+      "variacion_pct": 2.1614,
+      "impacto_indice_pct": 0.01686,
+      "volumen": 4081400
     },
     {
       "ticker": "WDC",
       "nombre": "Western Digital Corp",
       "peso_pct": 0.71,
-      "precio_actual": 298.52,
-      "precio_cierre_anterior": 298.83,
-      "variacion_pct": -0.1037,
-      "impacto_indice_pct": -0.00074,
-      "volumen": 3751217
+      "precio_actual": 315.12,
+      "precio_cierre_anterior": 298.52,
+      "variacion_pct": 5.5608,
+      "impacto_indice_pct": 0.03948,
+      "volumen": 5070200
     },
     {
       "ticker": "ASML",
       "nombre": "ASML Holding NV",
       "peso_pct": 0.69,
-      "precio_actual": 1329.5699,
-      "precio_cierre_anterior": 1333.5699,
-      "variacion_pct": -0.2999,
-      "impacto_indice_pct": -0.00207,
-      "volumen": 1353682
+      "precio_actual": 1309.24,
+      "precio_cierre_anterior": 1329.5699,
+      "variacion_pct": -1.5291,
+      "impacto_indice_pct": -0.01055,
+      "volumen": 2102100
     },
     {
       "ticker": "BKNG",
       "nombre": "Booking Holdings Inc",
       "peso_pct": 0.66,
-      "precio_actual": 151.32,
-      "precio_cierre_anterior": 148.69,
-      "variacion_pct": 1.7688,
-      "impacto_indice_pct": 0.01167,
-      "volumen": 4425274
+      "precio_actual": 155.42,
+      "precio_cierre_anterior": 151.32,
+      "variacion_pct": 2.7095,
+      "impacto_indice_pct": 0.01788,
+      "volumen": 5153000
     },
     {
       "ticker": "VRTX",
       "nombre": "Vertex Pharmaceuticals Inc",
       "peso_pct": 0.61,
-      "precio_actual": 540.0,
-      "precio_cierre_anterior": 546.05,
-      "variacion_pct": -1.108,
-      "impacto_indice_pct": -0.00676,
-      "volumen": 694337
+      "precio_actual": 541.07,
+      "precio_cierre_anterior": 540.0,
+      "variacion_pct": 0.1981,
+      "impacto_indice_pct": 0.00121,
+      "volumen": 768900
     },
     {
       "ticker": "ISRG",
       "nombre": "Intuitive Surgical Inc",
       "peso_pct": 0.57,
-      "precio_actual": 423.17,
-      "precio_cierre_anterior": 419.33,
-      "variacion_pct": 0.9158,
-      "impacto_indice_pct": 0.00522,
-      "volumen": 1286987
+      "precio_actual": 412.63,
+      "precio_cierre_anterior": 423.17,
+      "variacion_pct": -2.4907,
+      "impacto_indice_pct": -0.0142,
+      "volumen": 2336200
     },
     {
       "ticker": "SBUX",
       "nombre": "Starbucks Corp",
       "peso_pct": 0.52,
-      "precio_actual": 108.55,
-      "precio_cierre_anterior": 109.24,
-      "variacion_pct": -0.6316,
-      "impacto_indice_pct": -0.00328,
-      "volumen": 5059806
+      "precio_actual": 108.08,
+      "precio_cierre_anterior": 108.55,
+      "variacion_pct": -0.433,
+      "impacto_indice_pct": -0.00225,
+      "volumen": 5722900
     },
     {
       "ticker": "FTNT",
       "nombre": "Fortinet Inc",
       "peso_pct": 0.5,
-      "precio_actual": 184.555,
-      "precio_cierre_anterior": 168.39,
-      "variacion_pct": 9.5997,
-      "impacto_indice_pct": 0.048,
-      "volumen": 9878059
+      "precio_actual": 175.81,
+      "precio_cierre_anterior": 184.56,
+      "variacion_pct": -4.741,
+      "impacto_indice_pct": -0.0237,
+      "volumen": 5951200
     },
     {
       "ticker": "ADP",
       "nombre": "Automatic Data Processing Inc",
       "peso_pct": 0.49,
-      "precio_actual": 321.71,
-      "precio_cierre_anterior": 320.56,
-      "variacion_pct": 0.3587,
-      "impacto_indice_pct": 0.00176,
-      "volumen": 1402446
+      "precio_actual": 321.89,
+      "precio_cierre_anterior": 321.71,
+      "variacion_pct": 0.056,
+      "impacto_indice_pct": 0.00027,
+      "volumen": 1881300
     },
     {
       "ticker": "ARM",
       "nombre": "ARM Holdings PLC",
       "peso_pct": 0.47,
-      "precio_actual": 153.43,
-      "precio_cierre_anterior": 153.85,
-      "variacion_pct": -0.273,
-      "impacto_indice_pct": -0.00128,
-      "volumen": 4039806
+      "precio_actual": 161.14,
+      "precio_cierre_anterior": 153.43,
+      "variacion_pct": 5.0251,
+      "impacto_indice_pct": 0.02362,
+      "volumen": 3568500
     },
     {
       "ticker": "CEG",
       "nombre": "Constellation Energy Corp",
       "peso_pct": 0.47,
-      "precio_actual": 240.12,
-      "precio_cierre_anterior": 243.23,
-      "variacion_pct": -1.2786,
-      "impacto_indice_pct": -0.00601,
-      "volumen": 2803106
+      "precio_actual": 242.32,
+      "precio_cierre_anterior": 240.12,
+      "variacion_pct": 0.9162,
+      "impacto_indice_pct": 0.00431,
+      "volumen": 2744400
     },
     {
       "ticker": "ADBE",
       "nombre": "Adobe Inc",
       "peso_pct": 0.47,
-      "precio_actual": 220.58,
-      "precio_cierre_anterior": 214.91,
-      "variacion_pct": 2.6383,
-      "impacto_indice_pct": 0.0124,
-      "volumen": 3815404
+      "precio_actual": 208.1,
+      "precio_cierre_anterior": 220.58,
+      "variacion_pct": -5.6578,
+      "impacto_indice_pct": -0.02659,
+      "volumen": 12628700
     },
     {
       "ticker": "MELI",
       "nombre": "MercadoLibre Inc",
       "peso_pct": 0.44,
-      "precio_actual": 1479.13,
-      "precio_cierre_anterior": 1467.1,
-      "variacion_pct": 0.82,
-      "impacto_indice_pct": 0.00361,
-      "volumen": 508404
+      "precio_actual": 1462.01,
+      "precio_cierre_anterior": 1479.13,
+      "variacion_pct": -1.1574,
+      "impacto_indice_pct": -0.00509,
+      "volumen": 616700
     },
     {
       "ticker": "APP",
       "nombre": "AppLovin Corp",
       "peso_pct": 0.43,
-      "precio_actual": 433.38,
-      "precio_cierre_anterior": 389.04,
-      "variacion_pct": 11.3973,
-      "impacto_indice_pct": 0.04901,
-      "volumen": 10672306
+      "precio_actual": 437.0,
+      "precio_cierre_anterior": 433.38,
+      "variacion_pct": 0.8353,
+      "impacto_indice_pct": 0.00359,
+      "volumen": 4826400
     },
     {
       "ticker": "CMCSA",
       "nombre": "Comcast Corp",
       "peso_pct": 0.41,
-      "precio_actual": 27.31,
-      "precio_cierre_anterior": 25.16,
-      "variacion_pct": 8.5453,
-      "impacto_indice_pct": 0.03504,
-      "volumen": 53646166
+      "precio_actual": 27.17,
+      "precio_cierre_anterior": 27.31,
+      "variacion_pct": -0.5126,
+      "impacto_indice_pct": -0.0021,
+      "volumen": 28296200
     },
     {
       "ticker": "INTU",
       "nombre": "Intuit Inc",
       "peso_pct": 0.4,
-      "precio_actual": 283.0,
-      "precio_cierre_anterior": 273.77,
-      "variacion_pct": 3.3714,
-      "impacto_indice_pct": 0.01349,
-      "volumen": 3033218
+      "precio_actual": 284.44,
+      "precio_cierre_anterior": 283.0,
+      "variacion_pct": 0.5088,
+      "impacto_indice_pct": 0.00204,
+      "volumen": 3007800
     },
     {
       "ticker": "CSX",
       "nombre": "CSX Corp",
       "peso_pct": 0.4,
-      "precio_actual": 50.78,
-      "precio_cierre_anterior": 51.68,
-      "variacion_pct": -1.7415,
-      "impacto_indice_pct": -0.00697,
-      "volumen": 10611574
+      "precio_actual": 49.7,
+      "precio_cierre_anterior": 50.78,
+      "variacion_pct": -2.1268,
+      "impacto_indice_pct": -0.00851,
+      "volumen": 16154000
     },
     {
       "ticker": "MAR",
       "nombre": "Marriott International Inc/MD",
       "peso_pct": 0.39,
-      "precio_actual": 432.09,
-      "precio_cierre_anterior": 425.82,
-      "variacion_pct": 1.4725,
-      "impacto_indice_pct": 0.00574,
-      "volumen": 1506929
+      "precio_actual": 426.33,
+      "precio_cierre_anterior": 432.09,
+      "variacion_pct": -1.3331,
+      "impacto_indice_pct": -0.0052,
+      "volumen": 1832200
     },
     {
       "ticker": "DASH",
       "nombre": "DoorDash Inc",
       "peso_pct": 0.38,
-      "precio_actual": 174.04,
-      "precio_cierre_anterior": 180.59,
-      "variacion_pct": -3.627,
-      "impacto_indice_pct": -0.01378,
-      "volumen": 6605729
+      "precio_actual": 172.505,
+      "precio_cierre_anterior": 174.04,
+      "variacion_pct": -0.882,
+      "impacto_indice_pct": -0.00335,
+      "volumen": 3279200
     },
     {
       "ticker": "MNST",
       "nombre": "Monster Beverage Corp",
       "peso_pct": 0.38,
-      "precio_actual": 43.91,
-      "precio_cierre_anterior": 45.19,
-      "variacion_pct": -2.8325,
-      "impacto_indice_pct": -0.01076,
-      "volumen": 8935894
+      "precio_actual": 44.1,
+      "precio_cierre_anterior": 43.91,
+      "variacion_pct": 0.4327,
+      "impacto_indice_pct": 0.00164,
+      "volumen": 8809500
     },
     {
       "ticker": "REGN",
       "nombre": "Regeneron Pharmaceuticals Inc",
       "peso_pct": 0.37,
-      "precio_actual": 1060.48,
-      "precio_cierre_anterior": 1035.23,
-      "variacion_pct": 2.4391,
-      "impacto_indice_pct": 0.00902,
-      "volumen": 1143296
+      "precio_actual": 1052.01,
+      "precio_cierre_anterior": 1060.48,
+      "variacion_pct": -0.7987,
+      "impacto_indice_pct": -0.00296,
+      "volumen": 839100
     },
     {
       "ticker": "CDNS",
       "nombre": "Cadence Design Systems Inc",
       "peso_pct": 0.35,
-      "precio_actual": 307.0,
-      "precio_cierre_anterior": 290.14,
-      "variacion_pct": 5.811,
-      "impacto_indice_pct": 0.02034,
-      "volumen": 2678874
+      "precio_actual": 311.87,
+      "precio_cierre_anterior": 307.0,
+      "variacion_pct": 1.5863,
+      "impacto_indice_pct": 0.00555,
+      "volumen": 3111800
     },
     {
       "ticker": "CTAS",
       "nombre": "Cintas Corp",
       "peso_pct": 0.35,
-      "precio_actual": 221.75,
-      "precio_cierre_anterior": 220.14,
-      "variacion_pct": 0.7314,
-      "impacto_indice_pct": 0.00256,
-      "volumen": 1657340
+      "precio_actual": 224.02,
+      "precio_cierre_anterior": 221.75,
+      "variacion_pct": 1.0237,
+      "impacto_indice_pct": 0.00358,
+      "volumen": 1887200
     },
     {
       "ticker": "MDLZ",
       "nombre": "Mondelez International Inc",
       "peso_pct": 0.34,
-      "precio_actual": 67.01,
-      "precio_cierre_anterior": 66.4,
-      "variacion_pct": 0.9187,
-      "impacto_indice_pct": 0.00312,
-      "volumen": 8645987
+      "precio_actual": 66.5,
+      "precio_cierre_anterior": 67.01,
+      "variacion_pct": -0.7611,
+      "impacto_indice_pct": -0.00259,
+      "volumen": 7463500
     },
     {
       "ticker": "ROST",
       "nombre": "Ross Stores Inc",
       "peso_pct": 0.33,
-      "precio_actual": 194.67,
-      "precio_cierre_anterior": 196.77,
-      "variacion_pct": -1.0672,
-      "impacto_indice_pct": -0.00352,
-      "volumen": 2995342
+      "precio_actual": 194.99,
+      "precio_cierre_anterior": 194.67,
+      "variacion_pct": 0.1644,
+      "impacto_indice_pct": 0.00054,
+      "volumen": 2755000
     },
     {
       "ticker": "ABNB",
       "nombre": "Airbnb Inc",
       "peso_pct": 0.33,
-      "precio_actual": 185.76,
-      "precio_cierre_anterior": 184.18,
-      "variacion_pct": 0.8579,
-      "impacto_indice_pct": 0.00283,
-      "volumen": 2942978
+      "precio_actual": 189.58,
+      "precio_cierre_anterior": 185.76,
+      "variacion_pct": 2.0564,
+      "impacto_indice_pct": 0.00679,
+      "volumen": 6307600
     },
     {
       "ticker": "SNPS",
       "nombre": "Synopsys Inc",
       "peso_pct": 0.33,
-      "precio_actual": 419.81,
-      "precio_cierre_anterior": 399.9,
-      "variacion_pct": 4.9787,
-      "impacto_indice_pct": 0.01643,
-      "volumen": 2496090
+      "precio_actual": 457.33,
+      "precio_cierre_anterior": 419.81,
+      "variacion_pct": 8.9374,
+      "impacto_indice_pct": 0.02949,
+      "volumen": 4457200
     },
     {
       "ticker": "ORLY",
       "nombre": "O'Reilly Automotive Inc",
       "peso_pct": 0.32,
-      "precio_actual": 90.07,
-      "precio_cierre_anterior": 92.32,
-      "variacion_pct": -2.4372,
-      "impacto_indice_pct": -0.0078,
-      "volumen": 5091869
+      "precio_actual": 91.14,
+      "precio_cierre_anterior": 90.07,
+      "variacion_pct": 1.188,
+      "impacto_indice_pct": 0.0038,
+      "volumen": 4947800
     },
     {
       "ticker": "DDOG",
       "nombre": "Datadog Inc",
       "peso_pct": 0.31,
-      "precio_actual": 188.88,
-      "precio_cierre_anterior": 174.64,
-      "variacion_pct": 8.1539,
-      "impacto_indice_pct": 0.02528,
-      "volumen": 7012178
+      "precio_actual": 184.83,
+      "precio_cierre_anterior": 188.88,
+      "variacion_pct": -2.1442,
+      "impacto_indice_pct": -0.00665,
+      "volumen": 3999200
     },
     {
       "ticker": "AEP",
       "nombre": "American Electric Power Co Inc",
       "peso_pct": 0.3,
-      "precio_actual": 126.19,
-      "precio_cierre_anterior": 128.36,
-      "variacion_pct": -1.6906,
-      "impacto_indice_pct": -0.00507,
-      "volumen": 2485461
+      "precio_actual": 127.67,
+      "precio_cierre_anterior": 126.19,
+      "variacion_pct": 1.1728,
+      "impacto_indice_pct": 0.00352,
+      "volumen": 5362300
     },
     {
       "ticker": "LITE",
       "nombre": "Lumentum Holdings Inc",
       "peso_pct": 0.3,
-      "precio_actual": 557.22,
-      "precio_cierre_anterior": 552.29,
-      "variacion_pct": 0.8926,
-      "impacto_indice_pct": 0.00268,
-      "volumen": 3140897
+      "precio_actual": 582.62,
+      "precio_cierre_anterior": 557.22,
+      "variacion_pct": 4.5583,
+      "impacto_indice_pct": 0.01367,
+      "volumen": 3288500
     },
     {
       "ticker": "HON",
       "nombre": "Honeywell International Inc",
       "peso_pct": 0.29,
-      "precio_actual": 231.7,
-      "precio_cierre_anterior": 230.25,
-      "variacion_pct": 0.6297,
-      "impacto_indice_pct": 0.00183,
-      "volumen": 1656065
+      "precio_actual": 235.83,
+      "precio_cierre_anterior": 231.7,
+      "variacion_pct": 1.7825,
+      "impacto_indice_pct": 0.00517,
+      "volumen": 2584700
     },
     {
       "ticker": "PCAR",
       "nombre": "PACCAR Inc",
       "peso_pct": 0.29,
-      "precio_actual": 110.5,
-      "precio_cierre_anterior": 111.46,
-      "variacion_pct": -0.8613,
-      "impacto_indice_pct": -0.0025,
-      "volumen": 3105374
+      "precio_actual": 110.87,
+      "precio_cierre_anterior": 110.5,
+      "variacion_pct": 0.3348,
+      "impacto_indice_pct": 0.00097,
+      "volumen": 2653100
     },
     {
       "ticker": "BKR",
       "nombre": "Baker Hughes Co",
       "peso_pct": 0.28,
-      "precio_actual": 48.16,
-      "precio_cierre_anterior": 47.68,
-      "variacion_pct": 1.0067,
-      "impacto_indice_pct": 0.00282,
-      "volumen": 4446861
+      "precio_actual": 48.72,
+      "precio_cierre_anterior": 48.16,
+      "variacion_pct": 1.1628,
+      "impacto_indice_pct": 0.00326,
+      "volumen": 6204000
     },
     {
       "ticker": "MPWR",
       "nombre": "Monolithic Power Systems Inc",
       "peso_pct": 0.26,
-      "precio_actual": 1299.29,
-      "precio_cierre_anterior": 1307.28,
-      "variacion_pct": -0.6112,
-      "impacto_indice_pct": -0.00159,
-      "volumen": 471186
+      "precio_actual": 1357.8,
+      "precio_cierre_anterior": 1299.29,
+      "variacion_pct": 4.5032,
+      "impacto_indice_pct": 0.01171,
+      "volumen": 519100
     },
     {
       "ticker": "NXPI",
       "nombre": "NXP Semiconductors NV",
       "peso_pct": 0.25,
-      "precio_actual": 255.08,
-      "precio_cierre_anterior": 258.26,
-      "variacion_pct": -1.2313,
-      "impacto_indice_pct": -0.00308,
-      "volumen": 2567051
+      "precio_actual": 262.06,
+      "precio_cierre_anterior": 255.08,
+      "variacion_pct": 2.7364,
+      "impacto_indice_pct": 0.00684,
+      "volumen": 3647000
     },
     {
       "ticker": "FAST",
       "nombre": "Fastenal Co",
       "peso_pct": 0.25,
-      "precio_actual": 52.89,
-      "precio_cierre_anterior": 53.04,
-      "variacion_pct": -0.2828,
-      "impacto_indice_pct": -0.00071,
-      "volumen": 4073770
+      "precio_actual": 53.44,
+      "precio_cierre_anterior": 52.89,
+      "variacion_pct": 1.0399,
+      "impacto_indice_pct": 0.0026,
+      "volumen": 5700700
     },
     {
       "ticker": "FANG",
       "nombre": "Diamondback Energy Inc",
       "peso_pct": 0.25,
-      "precio_actual": 181.09,
-      "precio_cierre_anterior": 180.17,
-      "variacion_pct": 0.5106,
-      "impacto_indice_pct": 0.00128,
-      "volumen": 1232723
+      "precio_actual": 182.25,
+      "precio_cierre_anterior": 181.09,
+      "variacion_pct": 0.6406,
+      "impacto_indice_pct": 0.0016,
+      "volumen": 2152100
     },
     {
       "ticker": "TER",
       "nombre": "Teradyne Inc",
       "peso_pct": 0.25,
-      "precio_actual": 221.44,
-      "precio_cierre_anterior": 221.81,
-      "variacion_pct": -0.1668,
-      "impacto_indice_pct": -0.00042,
-      "volumen": 2161832
+      "precio_actual": 228.66,
+      "precio_cierre_anterior": 221.44,
+      "variacion_pct": 3.2605,
+      "impacto_indice_pct": 0.00815,
+      "volumen": 2152100
     },
     {
       "ticker": "PDD",
       "nombre": "PDD Holdings Inc",
       "peso_pct": 0.24,
-      "precio_actual": 89.15,
-      "precio_cierre_anterior": 86.68,
-      "variacion_pct": 2.8496,
-      "impacto_indice_pct": 0.00684,
-      "volumen": 6392685
+      "precio_actual": 89.12,
+      "precio_cierre_anterior": 89.15,
+      "variacion_pct": -0.0336,
+      "impacto_indice_pct": -8e-05,
+      "volumen": 5894700
     },
     {
       "ticker": "ALAB",
       "nombre": "Astera Labs Inc",
       "peso_pct": 0.23,
-      "precio_actual": 181.2,
-      "precio_cierre_anterior": 186.61,
-      "variacion_pct": -2.8991,
-      "impacto_indice_pct": -0.00667,
-      "volumen": 3731115
+      "precio_actual": 192.18,
+      "precio_cierre_anterior": 181.2,
+      "variacion_pct": 6.0596,
+      "impacto_indice_pct": 0.01394,
+      "volumen": 3351200
     },
     {
       "ticker": "HONA",
       "nombre": "Honeywell Aerospace Inc",
       "peso_pct": 0.22,
-      "precio_actual": 164.95,
-      "precio_cierre_anterior": 163.38,
-      "variacion_pct": 0.9609,
-      "impacto_indice_pct": 0.00211,
-      "volumen": 2402838
+      "precio_actual": 171.39,
+      "precio_cierre_anterior": 164.95,
+      "variacion_pct": 3.9042,
+      "impacto_indice_pct": 0.00859,
+      "volumen": 3403100
     },
     {
       "ticker": "NBIS",
       "nombre": "Nebius Group NV",
       "peso_pct": 0.22,
-      "precio_actual": 92.535,
-      "precio_cierre_anterior": 93.71,
-      "variacion_pct": -1.2539,
-      "impacto_indice_pct": -0.00276,
-      "volumen": 16748017
+      "precio_actual": 100.11,
+      "precio_cierre_anterior": 92.535,
+      "variacion_pct": 8.1861,
+      "impacto_indice_pct": 0.01801,
+      "volumen": 21503900
     },
     {
       "ticker": "XEL",
       "nombre": "Xcel Energy Inc",
       "peso_pct": 0.21,
-      "precio_actual": 79.78,
-      "precio_cierre_anterior": 80.91,
-      "variacion_pct": -1.3966,
-      "impacto_indice_pct": -0.00293,
-      "volumen": 9645352
+      "precio_actual": 79.29,
+      "precio_cierre_anterior": 79.78,
+      "variacion_pct": -0.6142,
+      "impacto_indice_pct": -0.00129,
+      "volumen": 12216200
     },
     {
       "ticker": "PYPL",
       "nombre": "PayPal Holdings Inc",
       "peso_pct": 0.21,
-      "precio_actual": 57.11,
-      "precio_cierre_anterior": 57.84,
-      "variacion_pct": -1.2621,
-      "impacto_indice_pct": -0.00265,
-      "volumen": 11180413
+      "precio_actual": 56.81,
+      "precio_cierre_anterior": 57.11,
+      "variacion_pct": -0.5253,
+      "impacto_indice_pct": -0.0011,
+      "volumen": 9245600
     },
     {
       "ticker": "CCEP",
       "nombre": "Coca-Cola Europacific Partners PLC",
       "peso_pct": 0.21,
-      "precio_actual": 122.39,
-      "precio_cierre_anterior": 122.21,
-      "variacion_pct": 0.1473,
-      "impacto_indice_pct": 0.00031,
-      "volumen": 1872415
+      "precio_actual": 121.77,
+      "precio_cierre_anterior": 122.39,
+      "variacion_pct": -0.5066,
+      "impacto_indice_pct": -0.00106,
+      "volumen": 1696200
     },
     {
       "ticker": "MSTR",
       "nombre": "Strategy Inc",
       "peso_pct": 0.21,
-      "precio_actual": 64.4,
-      "precio_cierre_anterior": 65.07,
-      "variacion_pct": -1.0297,
-      "impacto_indice_pct": -0.00216,
-      "volumen": 34174035
+      "precio_actual": 70.1,
+      "precio_cierre_anterior": 64.4,
+      "variacion_pct": 8.8509,
+      "impacto_indice_pct": 0.01859,
+      "volumen": 46138600
     },
     {
       "ticker": "ADSK",
       "nombre": "Autodesk Inc",
       "peso_pct": 0.2,
-      "precio_actual": 240.1,
-      "precio_cierre_anterior": 237.82,
-      "variacion_pct": 0.9587,
-      "impacto_indice_pct": 0.00192,
-      "volumen": 1342345
+      "precio_actual": 237.44,
+      "precio_cierre_anterior": 240.1,
+      "variacion_pct": -1.1079,
+      "impacto_indice_pct": -0.00222,
+      "volumen": 1045600
     },
     {
       "ticker": "EXC",
       "nombre": "Exelon Corp",
       "peso_pct": 0.2,
-      "precio_actual": 45.35,
-      "precio_cierre_anterior": 45.96,
-      "variacion_pct": -1.3272,
-      "impacto_indice_pct": -0.00265,
-      "volumen": 5623411
+      "precio_actual": 45.16,
+      "precio_cierre_anterior": 45.35,
+      "variacion_pct": -0.419,
+      "impacto_indice_pct": -0.00084,
+      "volumen": 7425100
     },
     {
       "ticker": "PAYX",
       "nombre": "Paychex Inc",
       "peso_pct": 0.19,
-      "precio_actual": 115.8,
-      "precio_cierre_anterior": 115.92,
-      "variacion_pct": -0.1035,
-      "impacto_indice_pct": -0.0002,
-      "volumen": 1610886
+      "precio_actual": 115.41,
+      "precio_cierre_anterior": 115.8,
+      "variacion_pct": -0.3368,
+      "impacto_indice_pct": -0.00064,
+      "volumen": 1708600
     },
     {
       "ticker": "IDXX",
       "nombre": "IDEXX Laboratories Inc",
       "peso_pct": 0.19,
-      "precio_actual": 722.32,
-      "precio_cierre_anterior": 718.38,
-      "variacion_pct": 0.5485,
-      "impacto_indice_pct": 0.00104,
-      "volumen": 452496
+      "precio_actual": 719.47,
+      "precio_cierre_anterior": 722.32,
+      "variacion_pct": -0.3946,
+      "impacto_indice_pct": -0.00075,
+      "volumen": 407500
     },
     {
       "ticker": "KDP",
       "nombre": "Keurig Dr Pepper Inc",
       "peso_pct": 0.19,
-      "precio_actual": 34.59,
-      "precio_cierre_anterior": 34.78,
-      "variacion_pct": -0.5463,
-      "impacto_indice_pct": -0.00104,
-      "volumen": 10989253
+      "precio_actual": 34.18,
+      "precio_cierre_anterior": 34.59,
+      "variacion_pct": -1.1853,
+      "impacto_indice_pct": -0.00225,
+      "volumen": 14418900
     },
     {
       "ticker": "FER",
       "nombre": "Ferrovial NV",
       "peso_pct": 0.18,
-      "precio_actual": 60.75,
-      "precio_cierre_anterior": 60.8,
-      "variacion_pct": -0.0822,
-      "impacto_indice_pct": -0.00015,
-      "volumen": 1975872
+      "precio_actual": 61.77,
+      "precio_cierre_anterior": 60.75,
+      "variacion_pct": 1.679,
+      "impacto_indice_pct": 0.00302,
+      "volumen": 2453300
     },
     {
       "ticker": "AXON",
       "nombre": "Axon Enterprise Inc",
       "peso_pct": 0.18,
-      "precio_actual": 397.42,
-      "precio_cierre_anterior": 380.47,
-      "variacion_pct": 4.455,
-      "impacto_indice_pct": 0.00802,
-      "volumen": 2069338
+      "precio_actual": 409.9,
+      "precio_cierre_anterior": 397.42,
+      "variacion_pct": 3.1402,
+      "impacto_indice_pct": 0.00565,
+      "volumen": 1972500
     },
     {
       "ticker": "CRWV",
       "nombre": "CoreWeave Inc",
       "peso_pct": 0.18,
-      "precio_actual": 44.87,
-      "precio_cierre_anterior": 45.23,
-      "variacion_pct": -0.7959,
-      "impacto_indice_pct": -0.00143,
-      "volumen": 39151525
+      "precio_actual": 46.94,
+      "precio_cierre_anterior": 44.87,
+      "variacion_pct": 4.6133,
+      "impacto_indice_pct": 0.0083,
+      "volumen": 45965000
+    },
+    {
+      "ticker": "MCHP",
+      "nombre": "Microchip Technology Inc",
+      "peso_pct": 0.18,
+      "precio_actual": 60.91,
+      "precio_cierre_anterior": 58.6,
+      "variacion_pct": 3.942,
+      "impacto_indice_pct": 0.0071,
+      "volumen": 11639400
     },
     {
       "ticker": "TRI",
       "nombre": "Thomson Reuters Corp",
       "peso_pct": 0.18,
-      "precio_actual": 111.84,
-      "precio_cierre_anterior": 109.88,
-      "variacion_pct": 1.7838,
-      "impacto_indice_pct": 0.00321,
-      "volumen": 559304
+      "precio_actual": 111.63,
+      "precio_cierre_anterior": 111.84,
+      "variacion_pct": -0.1878,
+      "impacto_indice_pct": -0.00034,
+      "volumen": 723700
     },
     {
       "ticker": "ROP",
       "nombre": "Roper Technologies Inc",
       "peso_pct": 0.18,
-      "precio_actual": 486.53,
-      "precio_cierre_anterior": 489.66,
-      "variacion_pct": -0.6392,
-      "impacto_indice_pct": -0.00115,
-      "volumen": 731841
+      "precio_actual": 483.73,
+      "precio_cierre_anterior": 486.53,
+      "variacion_pct": -0.5755,
+      "impacto_indice_pct": -0.00104,
+      "volumen": 529100
     },
     {
       "ticker": "WDAY",
       "nombre": "Workday Inc",
       "peso_pct": 0.17,
-      "precio_actual": 176.4,
-      "precio_cierre_anterior": 171.19,
-      "variacion_pct": 3.0434,
-      "impacto_indice_pct": 0.00517,
-      "volumen": 1824231
+      "precio_actual": 172.24,
+      "precio_cierre_anterior": 176.4,
+      "variacion_pct": -2.3583,
+      "impacto_indice_pct": -0.00401,
+      "volumen": 2283000
     },
     {
       "ticker": "ODFL",
       "nombre": "Old Dominion Freight Line Inc",
       "peso_pct": 0.17,
-      "precio_actual": 174.49,
-      "precio_cierre_anterior": 176.31,
-      "variacion_pct": -1.0323,
-      "impacto_indice_pct": -0.00175,
-      "volumen": 1173032
+      "precio_actual": 177.14,
+      "precio_cierre_anterior": 174.49,
+      "variacion_pct": 1.5187,
+      "impacto_indice_pct": 0.00258,
+      "volumen": 1669400
     },
     {
       "ticker": "TTWO",
       "nombre": "Take-Two Interactive Software Inc",
       "peso_pct": 0.17,
-      "precio_actual": 237.24,
-      "precio_cierre_anterior": 232.03,
-      "variacion_pct": 2.2454,
-      "impacto_indice_pct": 0.00382,
-      "volumen": 2402864
+      "precio_actual": 240.51,
+      "precio_cierre_anterior": 237.24,
+      "variacion_pct": 1.3783,
+      "impacto_indice_pct": 0.00234,
+      "volumen": 2828400
     },
     {
       "ticker": "RKLB",
       "nombre": "Rocket Lab Corp",
       "peso_pct": 0.16,
-      "precio_actual": 57.14,
-      "precio_cierre_anterior": 54.49,
-      "variacion_pct": 4.8633,
-      "impacto_indice_pct": 0.00778,
-      "volumen": 11806774
+      "precio_actual": 58.06,
+      "precio_cierre_anterior": 57.14,
+      "variacion_pct": 1.6101,
+      "impacto_indice_pct": 0.00258,
+      "volumen": 12285800
     },
     {
       "ticker": "ALNY",
       "nombre": "Alnylam Pharmaceuticals Inc",
       "peso_pct": 0.16,
-      "precio_actual": 178.15,
-      "precio_cierre_anterior": 177.53,
-      "variacion_pct": 0.3492,
-      "impacto_indice_pct": 0.00056,
-      "volumen": 1930724
+      "precio_actual": 179.55,
+      "precio_cierre_anterior": 178.15,
+      "variacion_pct": 0.7859,
+      "impacto_indice_pct": 0.00126,
+      "volumen": 1735200
     },
     {
       "ticker": "DXCM",
       "nombre": "Dexcom Inc",
       "peso_pct": 0.15,
-      "precio_actual": 78.05,
-      "precio_cierre_anterior": 76.23,
-      "variacion_pct": 2.3875,
-      "impacto_indice_pct": 0.00358,
-      "volumen": 5697770
+      "precio_actual": 77.86,
+      "precio_cierre_anterior": 78.05,
+      "variacion_pct": -0.2434,
+      "impacto_indice_pct": -0.00037,
+      "volumen": 5343100
     },
     {
       "ticker": "GEHC",
       "nombre": "GE HealthCare Technologies Inc",
       "peso_pct": 0.14,
-      "precio_actual": 82.74,
-      "precio_cierre_anterior": 84.25,
-      "variacion_pct": -1.7923,
-      "impacto_indice_pct": -0.00251,
-      "volumen": 2527196
+      "precio_actual": 80.53,
+      "precio_cierre_anterior": 82.74,
+      "variacion_pct": -2.671,
+      "impacto_indice_pct": -0.00374,
+      "volumen": 3718700
     },
     {
       "ticker": "CPRT",
       "nombre": "Copart Inc",
       "peso_pct": 0.14,
-      "precio_actual": 29.68,
-      "precio_cierre_anterior": 28.61,
-      "variacion_pct": 3.7399,
-      "impacto_indice_pct": 0.00524,
-      "volumen": 10844996
+      "precio_actual": 30.58,
+      "precio_cierre_anterior": 29.68,
+      "variacion_pct": 3.0323,
+      "impacto_indice_pct": 0.00425,
+      "volumen": 14099100
     },
     {
       "ticker": "KHC",
       "nombre": "Kraft Heinz Co/The",
       "peso_pct": 0.13,
-      "precio_actual": 25.34,
-      "precio_cierre_anterior": 25.68,
-      "variacion_pct": -1.324,
-      "impacto_indice_pct": -0.00172,
-      "volumen": 14801261
+      "precio_actual": 24.63,
+      "precio_cierre_anterior": 25.34,
+      "variacion_pct": -2.8019,
+      "impacto_indice_pct": -0.00364,
+      "volumen": 19453700
     }
   ],
   "errores": [
     {
       "ticker": "WBD",
-      "motivo": "sin datos válidos para la sesión de mercado vigente"
-    },
-    {
-      "ticker": "MCHP",
       "motivo": "sin datos válidos para la sesión de mercado vigente"
     }
   ]
