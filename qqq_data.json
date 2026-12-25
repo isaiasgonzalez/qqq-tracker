@@ -1,12 +1,12 @@
 {
   "indice": "QQQ",
-  "fecha_actualizacion": "2026-12-25T19:06:52",
+  "fecha_actualizacion": "2026-12-25T23:25:14",
   "fecha_datos_mercado": "2026-12-24",
   "mercado_operado_hoy": false,
   "variacion_real_qqq": 0.5286,
   "variacion_mensual_qqq": 6.698,
   "variacion_anual_qqq": 9.1212,
-  "total_componentes": 100,
+  "total_componentes": 101,
   "componentes": [
     {
       "ticker": "NVDA",
@@ -157,6 +157,16 @@
       "variacion_pct": 0.5007,
       "impacto_indice_pct": 0.00891,
       "volumen": 757500
+    },
+    {
+      "ticker": "PLTR",
+      "nombre": "Palantir Technologies Inc",
+      "peso_pct": 1.75,
+      "precio_actual": 208.16,
+      "precio_cierre_anterior": 207.83,
+      "variacion_pct": 0.1588,
+      "impacto_indice_pct": 0.00278,
+      "volumen": 7639900
     },
     {
       "ticker": "LRCX",
@@ -1010,10 +1020,6 @@
     }
   ],
   "errores": [
-    {
-      "ticker": "PLTR",
-      "motivo": "sin datos válidos para la sesión de mercado vigente"
-    },
     {
       "ticker": "WBD",
       "motivo": "sin datos válidos para la sesión de mercado vigente"
